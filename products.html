@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Watches - WatchStore.pk</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">⌚ WatchStore.pk</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Watches</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li>Cart (<span id="cart-count">0</span>)</li>
+                </ul>
+                <button class="menu-toggle">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Complete Watches Collection</h1>
+        <p>120+ Premium Watches | Karachi se Nationwide Free Delivery | COD Available</p>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="filters" style="max-width: 1200px; margin: 2rem auto; padding: 0 2rem; display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; justify-content: center;">
+        <select id="category-filter" style="padding: 0.8rem 1.2rem; border: 2px solid #e5e7eb; border-radius: 25px; font-size: 1rem;">
+            <option value="all">All Categories</option>
+            <option value="sports">Sports Watches</option>
+            <option value="casual">Casual</option>
+            <option value="luxury">Luxury</option>
+            <option value="smart">Smart Watches</option>
+            <option value="formal">Formal</option>
+        </select>
+        <select id="sort-filter" style="padding: 0.8rem 1.2rem; border: 2px solid #e5e7eb; border-radius: 25px; font-size: 1rem;">
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="name">Name A-Z</option>
+            <option value="new">Newest First</option>
+        </select>
+        <div style="font-weight: 500; color: var(--primary);">Showing: <span id="showing-count">12</span> Watches</div>
+    </section>
+
+    <section class="products-grid">
+        <!-- Sports Watches -->
+        <div class="product-card" data-category="sports" data-price="8999">
+            <img src="./assets/images/sports3.1.webp" alt="Sveston Sports">
+            <div class="product-info">
+    <h3>Sports Chronograph Pro</h3>
+    <div class="brand">Sveston</div>
+    <p class="price">Rs. 8,999</p>
+    <a href="watch-sports-chrono.html" class="add-cart" style="text-decoration: none; display: block; text-align: center;">View Details</a>
+</div>
+
+        </div>
+
+        <!-- Casual Steel -->
+        <div class="product-card" data-category="casual" data-price="12500">
+            <img src="./assets/images/steel watch.jpg" alt="Casio Steel">
+            <div class="product-info">
+    <h3>Casual Steel Watch</h3>
+    <div class="brand">Casio</div>
+    <p class="price">Rs. 12,500</p>
+    <a href="casual steel watch.html" class="add-cart" style="text-decoration: none; display: block; text-align: center;">View Details</a>
+</div>
+        </div>
+
+        <!-- Luxury Dress -->
+        <div class="product-card" data-category="luxury" data-price="15750">
+            <img src="./assets/images/classic dress watch.webp" alt="Curren Luxury">
+            <div class="product-info">
+    <h3>classic Dress Watch</h3>
+    <div class="brand">Curren</div>
+    <p class="price">Rs. 15,750</p>
+    <a href="classic Dress Watch Curren.html" class="add-cart" style="text-decoration: none; display: block; text-align: center;">View Details</a>
+</div>
+        </div>
+
+        <!-- Smart Watch -->
+        <div class="product-card" data-category="smart" data-price="9500">
+            <img src="./assets/images/smart fitness.jpeg" alt="Xiaomi Smart">
+            <div class="product-info">
+    <h3>Smart Fitness Tracker</h3>
+    <div class="brand">Xiaomo</div>
+    <p class="price">Rs. 9,500</p>
+    <a href="watch-sports-chrono.html" class="add-cart" style="text-decoration: none; display: block; text-align: center;">View Details</a>
+</div>
+        </div>
+
+        <!-- Gold Luxury -->
+        <div class="product-card" data-category="luxury" data-price="22000">
+            <img src="./assets/images/gold sonata.jpeg" alt="Sonata Gold">
+            <div class="product-info">
+    <h3>Luxury Gold Edition</h3>
+    <div class="brand">Sonata</div>
+    <p class="price">Rs. 22,000</p>
+    <a href="watch-sports-chrono.html" class="add-cart" style="text-decoration: none; display: block; text-align: center;">View Details</a>
+</div>
+        </div>
+
+        <!-- Leather Formal -->
+        <div class="product-card" data-category="formal" data-price="11200">
+            <img src="./assets/images/brown leather.jpeg" alt="Titan Leather">
+            <div class="product-info">
+    <h3>Brown Leather Formal</h3>
+    <div class="brand">Titan</div>
+    <p class="price">Rs. 11,200</p>
+    <a href="watch-sports-chrono.html" class="add-cart" style="text-decoration: none; display: block; text-align: center;">View Details</a>
+</div>
+        </div>
+
+        <!-- Diver Watch -->
+        <div class="product-card" data-category="sports" data-price="18999">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=280&fit=crop" alt="Diver Pro">
+            <div class="product-info">
+    <h3>Professional Driver 300M</h3>
+    <div class="brand">Seiko</div>
+    <p class="price">Rs. 18,999</p>
+    <a href="watch-sports-chrono.html" class="add-cart" style="text-decoration: none; display: block; text-align: center;">View Details</a>
+</div>
+        </div>
+
+        <!-- Minimalist -->
+        <div class="product-card" data-category="casual" data-price="7500">
+            <img src="./assets/images/mvmt.jpg" alt="Minimal Watch" style="width: 155px; margin-left: 105px;">
+            <div class="product-info">
+    <h3>Minimalist Everyday</h3>
+    <div class="brand">MVMT</div>
+    <p class="price">Rs. 7,500</p>
+    <a href="watch-sports-chrono.html" class="add-cart" style="text-decoration: none; display: block; text-align: center;">View Details</a>
+</div>
+        </div>
+
+        <!-- Skeleton Automatic -->
+        <div class="product-card" data-category="luxury" data-price="28500">
+            <img src="./assets/images/skeleton.jpg" alt="Auto Skeleton" style="width: 172px; margin-left: 105px;">
+            <div class="product-info">
+    <h3>Automatic Skeleton</h3>
+    <div class="brand">Orient</div>
+    <p class="price">Rs. 28,500</p>
+    <a href="watch-sports-chrono.html" class="add-cart" style="text-decoration: none; display: block; text-align: center;">View Details</a>
+</div>
+        </div>
+
+        <!-- Ladies Watch -->
+        <div class="product-card" data-category="casual" data-price="6500">
+            <img src="./assets/images/ladies rose gold.jpeg" alt="Ladies Rose Gold">
+            <div class="product-info">
+    <h3>Ladies Rose Gold</h3>
+    <div class="brand">Fossil</div>
+    <p class="price">Rs. 6,500</p>
+    <a href="watch-sports-chrono.html" class="add-cart" style="text-decoration: none; display: block; text-align: center;">View Details</a>
+</div>
+        </div>
+
+        <!-- Military Watch -->
+        <div class="product-card" data-category="sports" data-price="14500">
+            <img src="./assets/images/military.jpeg" alt="Military Green">
+            <div class="product-info">
+    <h3>Military Field Watch</h3>
+    <div class="brand">Luminox</div>
+    <p class="price">Rs. 14,500</p>
+    <a href="watch-sports-chrono.html" class="add-cart" style="text-decoration: none; display: block; text-align: center;">View Details</a>
+</div>
+        </div>
+
+        <!-- Vintage Style -->
+        <div class="product-card" data-category="formal" data-price="19999">
+            <img src="./assets/images/vintage.jpeg" alt="Vintage Chrono">
+            <div class="product-info">
+    <h3>Vintage Chronograph</h3>
+    <div class="brand">Pagani Design</div>
+    <p class="price">Rs. 19,999</p>
+    <a href="watch-sports-chrono.html" class="add-cart" style="text-decoration: none; display: block; text-align: center;">View Details</a>
+</div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="products.html">All Watches</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <p>&copy; 2025 WatchStore.pk - Karachi, Pakistan. Free Delivery Nationwide | 1 Year Warranty</p>
+    </footer>
+
+    <script src="./assets/js/script.js"></script>
+    <script>
+        // Products page specific JS
+        const categoryFilter = document.getElementById('category-filter');
+        const sortFilter = document.getElementById('sort-filter');
+        const showingCount = document.getElementById('showing-count');
+
+        categoryFilter.addEventListener('change', filterProducts);
+        sortFilter.addEventListener('change', sortProducts);
+
+        function filterProducts() {
+            const category = categoryFilter.value;
+            const cards = document.querySelectorAll('.product-card');
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'block';
+                    visibleCount++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+            showingCount.textContent = visibleCount;
+        }
+
+        function sortProducts() {
+            const sortValue = sortFilter.value;
+            const container = document.querySelector('.products-grid');
+            const cards = Array.from(container.children).filter(card => card.style.display !== 'none');
+
+            cards.sort((a, b) => {
+                if (sortValue === 'price-low') {
+                    return parseInt(a.dataset.price) - parseInt(b.dataset.price);
+                } else if (sortValue === 'price-high') {
+                    return parseInt(b.dataset.price) - parseInt(a.dataset.price);
+                } else if (sortValue === 'name') {
+                    return a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent);
+                }
+                return 0;
+            });
+
+            container.innerHTML = '';
+            cards.forEach(card => container.appendChild(card));
+        }
+    </script>
+</body>
+</html>
